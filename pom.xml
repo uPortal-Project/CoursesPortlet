@@ -51,7 +51,7 @@
     <jackson.version>2.14.1</jackson.version>
     <jaxb-api.version>2.3.1</jaxb-api.version>
     <jaxb-impl.version>2.3.9</jaxb-impl.version>
-    <jaxb2basics.version>0.13.1</jaxb2basics.version>
+    <jaxb2basics.version>2.0.16</jaxb2basics.version>
     <resource-server.version>1.5.3</resource-server.version>
     <slf4j.version>2.0.17</slf4j.version>
     <bouncycastle.version>1.87</bouncycastle.version>
@@ -146,7 +146,7 @@
         <version>1.2.1</version>
       </dependency>
       <dependency>
-        <groupId>org.jvnet.jaxb2_commons</groupId>
+        <groupId>org.jvnet.jaxb</groupId>
         <artifactId>jaxb2-basics-runtime</artifactId>
         <version>${jaxb2basics.version}</version>
       </dependency>
@@ -253,9 +253,9 @@
     <pluginManagement>
       <plugins>
         <plugin>
-          <groupId>org.jvnet.jaxb2.maven2</groupId>
-          <artifactId>maven-jaxb2-plugin</artifactId>
-          <version>0.15.3</version>
+          <groupId>org.jvnet.jaxb</groupId>
+          <artifactId>jaxb-maven-plugin</artifactId>
+          <version>${jaxb2basics.version}</version>
           <executions>
             <execution>
               <goals>
@@ -282,7 +282,7 @@
             </args>
             <plugins>
               <plugin>
-                <groupId>org.jvnet.jaxb2_commons</groupId>
+                <groupId>org.jvnet.jaxb</groupId>
                 <artifactId>jaxb2-basics</artifactId>
                 <version>${jaxb2basics.version}</version>
               </plugin>
