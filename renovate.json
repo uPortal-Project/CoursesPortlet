@@ -16,11 +16,6 @@
       "description": "This portlet predates the Hibernate 4+ line. Later majors require Spring 4+, Jakarta EE, or Java 17+."
     },
     {
-      "matchPackageNames": ["org.codehaus.plexus:plexus-archiver"],
-      "allowedVersions": "< 4.10.0",
-      "description": "plexus-archiver 4.10+ requires a newer commons-io than the one bundled with maven-war-plugin 3.4.0."
-    },
-    {
       "matchPackageNames": [
         "org.jvnet.jaxb:jaxb-maven-plugin",
         "org.jvnet.jaxb:jaxb2-basics",
